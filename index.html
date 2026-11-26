@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Путь странника — 3D приключение</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading">Загрузка мира…</div>
+  <div id="hud">
+    <div class="brand">ПУТЬ СТРАННИКА <span>3D ADVENTURE</span></div>
+    <div class="mission">
+      <small>ТЕКУЩЕЕ ИСПЫТАНИЕ</small>
+      <strong id="missionTitle">Доберись до деревни</strong>
+      <p id="missionText">Исследуй мир и найди светящийся ориентир.</p>
+    </div>
+    <div class="stats"><span>МИР</span><b id="worldName">Зелёная долина</b><span>ПРОГРЕСС</span><b id="progress">0 / 3</b></div>
+    <div id="hint">WASD — движение · Shift — бег · Space — прыжок · мышь — камера · E — взаимодействие</div>
+  </div>
+  <div id="centerMessage"></div>
+  <div id="crosshair">+</div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
